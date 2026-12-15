@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://belkino-domiki.github.io/sitemap.xml
